@@ -69,8 +69,8 @@ You'll need [Rust and Cargo](https://www.rust-lang.org/tools/install) installed.
 ### Clone it
 
 ```bash
-git clone https://github.com/emmatoad-droid/debbuging_life_with_a_bathtoy.git
-cd debbuging_life_with_a_bathtoy
+git clone https://github.com/emmatoad-droid/debugging_life_with_a_bathtoy.git
+cd debugging_life_with_a_bathtoy
 ```
 
 ### Run it
@@ -87,7 +87,7 @@ To get the duck as a command you can run from anywhere:
 
 ```bash
 cargo install --path .
-debbuging-life-with-a-bathtoy
+debugging-life-with-a-bathtoy
 ```
 
 ## Example wisdom

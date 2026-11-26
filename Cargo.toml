@@ -1,5 +1,5 @@
 [package]
-name = "debbuging-life-with-a-bathtoy"
+name = "debugging-life-with-a-bathtoy"
 version = "0.1.0"
 edition = "2021"
 
